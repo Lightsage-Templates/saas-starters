@@ -1,0 +1,14 @@
+load("@rules_go//go:def.bzl", "go_library", "go_test")
+
+go_library(
+    name = "billing",
+    srcs = ["billing.go"],
+    importpath = "github.com/tasklane/tasklane/libs/billing",
+    visibility = ["//visibility:public"],
+)
+
+go_test(
+    name = "billing_test",
+    srcs = ["billing_test.go"],
+    embed = [":billing"],
+)

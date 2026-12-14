@@ -1,0 +1,16 @@
+# Shared Bazel flags for everyone, CI included.
+common --enable_bzlmod
+
+build --disk_cache=~/.cache/tasklane-bazel-disk
+build --incompatible_strict_action_env
+
+test --test_output=errors
+test --test_summary=terse
+
+# CI uses: bazel test --config=ci //...
+build:ci --noshow_progress
+build:ci --curses=no
+build:ci --color=yes
+
+# Machine-specific flags (git-ignored).
+try-import %workspace%/.bazelrc.user

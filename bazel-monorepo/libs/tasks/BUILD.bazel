@@ -1,0 +1,14 @@
+load("@rules_go//go:def.bzl", "go_library", "go_test")
+
+go_library(
+    name = "tasks",
+    srcs = ["tasks.go"],
+    importpath = "github.com/tasklane/tasklane/libs/tasks",
+    visibility = ["//visibility:public"],
+)
+
+go_test(
+    name = "tasks_test",
+    srcs = ["tasks_test.go"],
+    embed = [":tasks"],
+)

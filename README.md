@@ -11,3 +11,4 @@ feature without describing the app first.
 | `web-e2e` | Next.js 16 + Playwright | The Tasklane web app with its Playwright end-to-end suite (Chromium and WebKit, JUnit report) and a GitHub Actions CI workflow |
 | `python-assistant` | FastAPI + OpenAI | Tasklane Assistant: an in-app chat assistant with a tool-calling loop, and support-ticket triage |
 | `node-digest` | Express 5 + OpenAI | Tasklane Digest: weekly AI summaries of each project's task changes |
+| `bazel-monorepo` | Bazel 8 + Go | Tasklane monorepo: API service and shared libraries built and tested with Bazel, GitHub Actions CI, no shared cache or remote execution yet |
